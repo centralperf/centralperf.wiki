@@ -13,7 +13,7 @@ Here are ideas for the future of the solution
 First stable version
 
 ### CP 2.0
-* Platforms management
+* Platforms management (and plateform parameters, to track configuration changes along runs)
 * Compare runs results
 * Graphs display filters / parameters
 * Comment results
