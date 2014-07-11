@@ -4,5 +4,6 @@ Welcome to the Central Perf documentation center
 * User guide
 * Developer guide
 * [Roadmap](Roadmap)
+* [Release Notes](Release-notes)
 * [Central Perf is based on...](Central Perf is based on...)
 * Contacts
